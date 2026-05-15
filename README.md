@@ -1,18 +1,13 @@
-# Internet Archive - Documents Tracker
+# IA Documents
 
-This is an automated reporting pipeline application ("spoke") within the `govtools` monorepo. It tracks and reports document status to the Internet Archive ecosystem.
+Internet Archive document explorer.
 
-## Overview
+## Role
+- **Discovery**: Search and visualize document collections hosted on the Internet Archive.
 
-- **Framework**: Next.js
-- **Port**: 3003 (Internal Docker proxy mapping)
+## Technical Stack
+- **Framework**: Next.js 15
 
-## Development
-
-```bash
-cd govtools/ia-documents
-npm install
-npm run dev
-```
-
-For environment secrets, please use the master `.env.local` located at the root of the monorepo (`govtools/`).
+## Local Setup
+1. Copy \`.env.example\` to \`.env.local\`.
+2. \`npm install && npm run dev\`
